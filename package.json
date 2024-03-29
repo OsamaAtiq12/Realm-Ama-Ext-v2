@@ -6,7 +6,7 @@
   "license": "MIT",
   "scripts": {
     "watch": "webpack --watch --progress --config webpack.dev.js",
-    "build": "webpack --watch --progress --config webpack.prod.js"
+    "build": "node init && webpack --watch --progress --config webpack.prod.js"
   },
   "devDependencies": {
     "@svgr/webpack": "^8.1.0",
